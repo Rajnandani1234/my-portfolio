@@ -214,7 +214,7 @@ img { display: block; max-width: 100%; }
   font-family: var(--mono); font-size: 0.62rem; font-weight: 700;
   background: var(--cream); color: var(--ink);
 }
-.photo-card .photo-placeholder, .photo-card img { width: 100%; height: 100%; object-fit: cover; border-radius: 4px; }
+.photo-card img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 22%; border-radius: 4px; }
 .photo-placeholder {
   display: grid; place-items: center;
   font-family: var(--display); font-weight: 800; font-size: 2.6rem; letter-spacing: -0.05em;
